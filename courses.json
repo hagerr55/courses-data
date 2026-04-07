@@ -1,0 +1,233 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Full Stack Web Development",
+      "shortDescription": "Build full web applications.",
+      "detailedDescription": "Learn HTML, CSS, JavaScript, React, Node.js, and databases to build complete apps.",
+      "price": 120,
+      "duration": "8 weeks",
+      "rating": { "rate": 4.7, "stars": 5 },
+      "level": "Intermediate",
+      "mainImage": "https://miro.medium.com/0*ZEPJsASfB2z7hi_0",
+      "gallery": [
+        "https://www.collidu.com/media/catalog/product/img/f/4/f4b492cf870f5a613ad9ad47593afaa0de95421803e8123cc6792c603fd957f5/full-stack-development-slide1.png",
+        "https://img.freepik.com/premium-vector/full-stack-developer-working-computer-it-professional-programmer-coding-website-creation-proccess-computer-technology_277904-5495.jpg?semt=ais_incoming&w=740&q=80"
+      ],
+      "instructor": {
+        "name": "Ahmed Hassan",
+        "bio": "Full Stack Developer with 8 years experience.",
+        "image": "https://randomuser.me/api/portraits/men/32.jpg"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Python for Beginners",
+      "shortDescription": "Start coding with Python.",
+      "detailedDescription": "Learn Python basics, loops, functions, and simple projects.",
+      "price": 60,
+      "duration": "4 weeks",
+      "rating": { "rate": 4.5, "stars": 5 },
+      "level": "Beginner",
+      "mainImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7pYaC0CzN9Jo49tQFN5GJoqybrNVn6ehlGQ&s",
+      "gallery": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8b7T1D8yi3Xap6pyLSIW3PHXfe-6Kgxcfnw&s"
+      ],
+      "instructor": {
+        "name": "Sara Ali",
+        "bio": "Python instructor for beginners.",
+        "image": "https://randomuser.me/api/portraits/women/44.jpg"
+      }
+    },
+    {
+      "id": 3,
+      "title": "UI/UX Design",
+      "shortDescription": "Design modern interfaces.",
+      "detailedDescription": "Learn Figma, prototyping, and UX principles.",
+      "price": 90,
+      "duration": "6 weeks",
+      "rating": { "rate": 4.8, "stars": 5 },
+      "level": "Advanced",
+      "mainImage": "https://enozom.com/wp-content/uploads/2024/04/mobile-app-design-fundamentals-the-difference-between-UI-and-UX.webp",
+      "gallery": [
+        "https://img.freepik.com/free-vector/gradient-ui-ux-background_23-2149052117.jpg"
+      ],
+      "instructor": {
+        "name": "Mona Ibrahim",
+        "bio": "Senior UI/UX Designer.",
+        "image": "https://randomuser.me/api/portraits/women/68.jpg"
+      }
+    },
+    {
+      "id": 4,
+      "title": "JavaScript Mastery",
+      "shortDescription": "Master JavaScript deeply.",
+      "detailedDescription": "Advanced JS concepts like closures, async, DOM, and APIs.",
+      "price": 80,
+      "duration": "5 weeks",
+      "rating": { "rate": 4.6, "stars": 5 },
+      "level": "Intermediate",
+      "mainImage": "https://m.media-amazon.com/images/I/61RLX9RI8WL._UF1000,1000_QL80_.jpg",
+      "gallery": [
+        "https://assets.roadmap.sh/guest/javascript-learning-path-o3smu.png"
+      ],
+      "instructor": {
+        "name": "Omar Khaled",
+        "bio": "Frontend expert and JS specialist.",
+        "image": "https://randomuser.me/api/portraits/men/55.jpg"
+      }
+    },
+    {
+      "id": 5,
+      "title": "React JS Bootcamp",
+      "shortDescription": "Build apps with React.",
+      "detailedDescription": "Learn components, hooks, routing, and state management.",
+      "price": 100,
+      "duration": "6 weeks",
+      "rating": { "rate": 4.7, "stars": 5 },
+      "level": "Intermediate",
+      "mainImage": "https://cdn.wccftech.com/wp-content/uploads/2016/05/42f584ce79976c2a1990099bd5cf16a7a4047ce1_main_hero_image.jpg",
+      "gallery": [
+        "https://www.tvisha.com/data/tech-tutorials/reactjs_codeacademy.jpg"
+      ],
+      "instructor": {
+        "name": "Youssef Adel",
+        "bio": "React developer with real-world projects.",
+        "image": "https://randomuser.me/api/portraits/men/21.jpg"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Data Structures",
+      "shortDescription": "Learn core CS concepts.",
+      "detailedDescription": "Arrays, linked lists, stacks, queues, trees, and graphs.",
+      "price": 70,
+      "duration": "5 weeks",
+      "rating": { "rate": 4.4, "stars": 5 },
+      "level": "Beginner",
+      "mainImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ji69HYeNqt2YPsYqeR_61Vzx3YcQpVT8cg&s",
+      "gallery": [
+        "https://aigents.co/_ipx/f_webp&fit_cover&pos_entropy&s_660x330/https://aigents.co/api/learn/image/26f1865c3d94d6075dd72a4d3d6b587d9696fe47"
+      ],
+      "instructor": {
+        "name": "Hassan Mostafa",
+        "bio": "Computer science instructor.",
+        "image": "https://randomuser.me/api/portraits/men/40.jpg"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Machine Learning Basics",
+      "shortDescription": "Intro to ML concepts.",
+      "detailedDescription": "Supervised learning, models, and simple ML projects.",
+      "price": 110,
+      "duration": "7 weeks",
+      "rating": { "rate": 4.6, "stars": 5 },
+      "level": "Advanced",
+      "mainImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJb_hBb-ZHBOG_5Ptwi4022rpmxnIz097okA&s",
+      "gallery": [
+        "https://miro.medium.com/1*iPFEzWcE0NxB62P7gx8j5A.jpeg"
+      ],
+      "instructor": {
+        "name": "Nour ElDin",
+        "bio": "AI engineer and ML specialist.",
+        "image": "https://randomuser.me/api/portraits/men/60.jpg"
+      }
+    },
+    {
+      "id": 8,
+      "title": "Mobile App Development",
+      "shortDescription": "Build mobile apps.",
+      "detailedDescription": "Create Android/iOS apps using modern frameworks.",
+      "price": 130,
+      "duration": "8 weeks",
+      "rating": { "rate": 4.7, "stars": 5 },
+      "level": "Intermediate",
+      "mainImage": "https://img.freepik.com/free-vector/app-development-banner_33099-1720.jpg?semt=ais_hybrid&w=740&q=80",
+      "gallery": [
+        "https://telliant.com/wp-content/themes/telliant/assets/img/blog-img/approaches-to-mobile-app-dev.webp"
+      ],
+      "instructor": {
+        "name": "Ali Mahmoud",
+        "bio": "Mobile developer with 6 years experience.",
+        "image": "https://randomuser.me/api/portraits/men/10.jpg"
+      }
+    },
+    {
+      "id": 9,
+      "title": "Cyber Security",
+      "shortDescription": "Protect systems and data.",
+      "detailedDescription": "Learn ethical hacking, security basics, and protection methods.",
+      "price": 140,
+      "duration": "9 weeks",
+      "rating": { "rate": 4.8, "stars": 5 },
+      "level": "Advanced",
+      "mainImage": "https://cdn.shopify.com/s/files/1/0299/9215/7283/files/Cybersecurity_certiprof.webp?v=1733832542",
+      "gallery": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGUu5JbmcoSAKguc0mTqg56Ee534A79c_WXA&s"
+      ],
+      "instructor": {
+        "name": "Khaled Fathy",
+        "bio": "Cyber security expert.",
+        "image": "https://randomuser.me/api/portraits/men/70.jpg"
+      }
+    },
+    {
+      "id": 10,
+      "title": "Database Fundamentals",
+      "shortDescription": "Learn databases basics.",
+      "detailedDescription": "SQL, database design, and data management.",
+      "price": 65,
+      "duration": "4 weeks",
+      "rating": { "rate": 4.3, "stars": 5 },
+      "level": "Beginner",
+      "mainImage":  "https://community.aws/raw-post-images/concepts/devops-essentials/images/devops_loop.jpeg?imgSize=1600x960",
+      "gallery": [
+        "https://img-c.udemycdn.com/course/480x270/2336032_7db4_4.jpg?w=3840&q=75"
+      ],
+      "instructor": {
+        "name": "Salma Ahmed",
+        "bio": "Database engineer.",
+        "image": "https://randomuser.me/api/portraits/women/22.jpg"
+      }
+    },
+    {
+      "id": 11,
+      "title": "DevOps Essentials",
+      "shortDescription": "Learn CI/CD and deployment.",
+      "detailedDescription": "Docker, Kubernetes, and cloud deployment basics.",
+      "price": 115,
+      "duration": "6 weeks",
+      "rating": { "rate": 4.6, "stars": 5 },
+      "level": "Intermediate",
+      "mainImage": "https://community.aws/raw-post-images/concepts/devops-essentials/images/devops_loop.jpeg?imgSize=1600x960",
+      "gallery": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT03qM4pP2_QLBaQZ7oQSwTKHee-L-DfPOoMQ&s"
+      ],
+      "instructor": {
+        "name": "Tarek Adel",
+        "bio": "DevOps engineer.",
+        "image": "https://randomuser.me/api/portraits/men/18.jpg"
+      }
+    },
+    {
+      "id": 12,
+      "title": "Graphic Design Basics",
+      "shortDescription": "Start design journey.",
+      "detailedDescription": "Photoshop, Illustrator, and design fundamentals.",
+      "price": 50,
+      "duration": "3 weeks",
+      "rating": { "rate": 4.2, "stars": 5 },
+      "level": "Beginner",
+      "mainImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGX9sgdJD7P61le2dSI1Xe_92JRZyitKHK0Q&s",
+      "gallery": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy-LmsOPTVwXqmaaEyyowYV1nJLJgvl0TD-g&s"
+      ],
+      "instructor": {
+        "name": "Laila Hassan",
+        "bio": "Creative graphic designer.",
+        "image": "https://randomuser.me/api/portraits/women/30.jpg"
+      }
+    }
+  ]
+}
